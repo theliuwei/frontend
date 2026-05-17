@@ -1,0 +1,1275 @@
+{
+  "language": "语言",
+  "languageName": "简体中文",
+  "actions": {
+    "confirm": "确认",
+    "cancel": "取消",
+    "clear": "清空",
+    "search": "查询",
+    "reset": "重置",
+    "close": "关闭",
+    "refresh": "刷新",
+    "expand": "展开",
+    "collapse": "收起"
+  },
+  "messages": {
+    "saveSuccess": "保存成功",
+    "createSuccess": "新增成功",
+    "submitFailed": "提交失败，请稍后重试",
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败，请稍后重试"
+  },
+  "adminTable": {
+    "actions": "操作",
+    "edit": "编辑",
+    "create": "新增",
+    "delete": "删除",
+    "confirmDeleteTitle": "确认删除",
+    "confirmDeleteContent": "将删除 {{count}} 条记录，是否继续？",
+    "backToList": "返回列表",
+    "selected": "已选择",
+    "items": "项"
+  },
+  "common": {
+    "listTitle": "应用列表",
+    "yes": "是",
+    "no": "否",
+    "unbound": "未绑定"
+  },
+  "form": {
+    "placeholders": {
+      "input": "请输入",
+      "select": "请选择",
+      "uploadDemo": "选择文件（演示 Upload + getValueFromEvent）"
+    }
+  },
+  "pagination": {
+    "totalRange": "第 {{start}}-{{end}} 条 / 共 {{total}} 条"
+  },
+  "fields": {
+    "id": "ID",
+    "createdAt": "创建时间",
+    "updatedAt": "更新时间",
+    "sortOrder": "排序"
+  },
+  "status": {
+    "label": "状态",
+    "enabled": "启用",
+    "disabled": "停用",
+    "visible": "展示",
+    "hidden": "隐藏"
+  },
+  "permission": {
+    "deniedTitle": "无权限访问",
+    "deniedDesc": "你没有权限查看此页面。"
+  },
+  "adminLayout": {
+    "home": "首页",
+    "profile": "个人中心",
+    "backToPortal": "返回门户首页",
+    "logout": "退出登录",
+    "notLoggedIn": "未登录",
+    "user": "用户",
+    "emptyMenu": "暂无导航数据。请在后端 Django Admin（导航菜单项）配置，并执行 seed 命令初始化。",
+    "emptyMenuHint": "在 backend 目录执行：`python manage.py seed_nav_menu`；多租户可执行 `python manage.py seed_nav_menu --all-schemas`。企业用户使用已绑定租户的主机名访问后台，否则会因无租户上下文而看不到条目。",
+    "expandSidebar": "展开侧边栏",
+    "collapseSidebar": "收起侧边栏",
+    "messages": {
+      "loadMenuFailed": "加载菜单失败"
+    }
+  },
+  "menuNav": {
+    "dashboard": "工作台",
+    "companies": "公司管理",
+    "members": "成员管理",
+    "products": "产品管理",
+    "inquiries": "询盘管理",
+    "customers": "客户管理",
+    "quotations": "报价管理",
+    "settingsGroup": "系统设置",
+    "settingsMenus": "菜单管理",
+    "settingsRoles": "角色管理",
+    "settingsUsers": "用户管理",
+    "settingsApprovals": "审批管理",
+    "settingsVat": "VAT 税率",
+    "settingsConsents": "同意记录",
+    "siteGroup": "独立站配置",
+    "siteConfig": "基础配置",
+    "sitePartners": "合作商管理",
+    "siteCategories": "类目管理",
+    "siteProducts": "产品管理",
+    "siteHeroCarousel": "首页轮播",
+    "siteHomeSpotlight": "首页主推产品",
+    "siteFeaturedCards": "首页精选产品",
+    "sitePartnerShowcaseBlocks": "产品页合作商区块",
+    "sitePartnerShowcaseItems": "产品页合作商条目",
+    "siteFooter": "页脚模块",
+    "siteNavMenus": "导航菜单"
+  },
+  "themeToggle": {
+    "light": "明亮",
+    "dark": "暗黑",
+    "aria": {
+      "darkToLight": "当前为暗黑模式，切换为明亮",
+      "lightToDark": "当前为明亮模式，切换为暗黑"
+    }
+  },
+  "publicLayout": {
+    "admin": "管理后台",
+    "loggedIn": "已登录",
+    "logout": "退出",
+    "tenantApply": "公司入驻",
+    "login": "登录",
+    "register": "注册"
+  },
+  "login": {
+    "title": "登录",
+    "fields": {
+      "username": "用户名",
+      "password": "密码"
+    },
+    "placeholders": {
+      "username": "用户名",
+      "password": "密码"
+    },
+    "validation": {
+      "usernameRequired": "请输入用户名",
+      "passwordRequired": "请输入密码"
+    },
+    "actions": {
+      "submit": "登录",
+      "register": "注册"
+    },
+    "messages": {
+      "success": "登录成功",
+      "failed": "登录失败"
+    },
+    "noAccount": "还没有账号？"
+  },
+  "register": {
+    "title": "注册",
+    "description": "提交后账号将进入待审批状态，管理员通过后方可登录。",
+    "fields": {
+      "username": "用户名",
+      "email": "邮箱",
+      "firstNameOptional": "名（选填）",
+      "lastNameOptional": "姓（选填）",
+      "password": "密码",
+      "passwordConfirm": "确认密码"
+    },
+    "placeholders": {
+      "username": "登录用用户名",
+      "firstName": "名",
+      "lastName": "姓",
+      "password": "至少 8 位",
+      "passwordConfirm": "再次输入密码"
+    },
+    "validation": {
+      "usernameRequired": "请输入用户名",
+      "emailRequired": "请输入邮箱",
+      "emailInvalid": "邮箱格式不正确",
+      "passwordRequired": "请设置密码",
+      "passwordMin": "密码至少 8 位",
+      "passwordConfirmRequired": "请再次输入密码",
+      "passwordMismatch": "两次输入的密码不一致"
+    },
+    "actions": {
+      "submit": "注册",
+      "login": "登录"
+    },
+    "messages": {
+      "failed": "注册失败",
+      "submitted": "注册申请已提交"
+    },
+    "hasAccount": "已有账号？"
+  },
+  "tenantApply": {
+    "title": "公司入驻申请",
+    "description": "请填写公司资料和主管理员账号。审核通过后系统会自动创建租户、主管理员和企业管理员角色。",
+    "fields": {
+      "companyName": "公司名称",
+      "companyCode": "公司代码",
+      "companyAddress": "公司地址",
+      "contactName": "联系人",
+      "contactPhone": "联系电话",
+      "contactEmail": "联系邮箱",
+      "adminUsername": "主管理员用户名",
+      "adminEmail": "主管理员邮箱",
+      "adminFirstName": "主管理员名",
+      "adminLastName": "主管理员姓",
+      "adminPhone": "主管理员手机",
+      "adminPassword": "主管理员初始密码",
+      "passwordConfirm": "确认密码",
+      "requestedMaxMembers": "申请员工账号上限",
+      "requestedStorageQuota": "申请附件容量上限(MB)"
+    },
+    "placeholders": {
+      "companyName": "例如：深圳某某外贸有限公司",
+      "companyCode": "例如：shenzhen-trade，创建后用于租户标识",
+      "companyAddress": "请输入公司注册地址或办公地址",
+      "contactName": "联系人姓名",
+      "contactPhone": "联系电话",
+      "adminUsername": "登录用用户名",
+      "firstName": "名",
+      "lastName": "姓",
+      "password": "至少 8 位",
+      "passwordConfirm": "再次输入密码"
+    },
+    "validation": {
+      "companyNameRequired": "请输入公司名称",
+      "companyCodeRequired": "请输入公司代码",
+      "emailInvalid": "邮箱格式不正确",
+      "adminUsernameRequired": "请输入主管理员用户名",
+      "adminEmailRequired": "请输入主管理员邮箱",
+      "adminPasswordRequired": "请设置主管理员密码",
+      "passwordMin": "密码至少 8 位",
+      "passwordConfirmRequired": "请再次输入密码",
+      "passwordMismatch": "两次输入的密码不一致",
+      "maxMembersRequired": "请输入账号上限",
+      "storageRequired": "请输入容量上限"
+    },
+    "actions": {
+      "submit": "提交入驻申请",
+      "login": "登录"
+    },
+    "messages": {
+      "success": "入驻申请已提交，运营审核通过后会开通公司账号。",
+      "failed": "提交入驻申请失败"
+    },
+    "hasAccount": "已有账号？"
+  },
+  "home": {
+    "badge": "Achievers Automation",
+    "title": "工业自动化 · 产品与内容门户",
+    "subtitle": "面向企业与团队的统一入口：产品资料、品牌与公司内容、权限协作与开放接口，一站式支撑日常运营。",
+    "actions": {
+      "enterAdmin": "进入管理后台",
+      "logout": "退出登录",
+      "login": "登录",
+      "register": "注册账号"
+    },
+    "coreTitle": "核心能力",
+    "coreDesc": "与后端 Achievers Automation API 对齐的能力模块，可按角色逐步开放给团队成员。",
+    "features": {
+      "products": {
+        "title": "产品与目录",
+        "desc": "统一管理产品型号、分类与展示资料，支撑销售与技术支持场景。"
+      },
+      "brand": {
+        "title": "品牌与内容",
+        "desc": "多品牌、公司介绍与联系信息集中维护，保持对外信息一致、可追溯。"
+      },
+      "security": {
+        "title": "权限与安全",
+        "desc": "基于角色的访问控制（RBAC）与 JWT 认证，接口与操作可按权限精细拆分。"
+      },
+      "api": {
+        "title": "开放 API",
+        "desc": "标准 REST 接口与在线文档，便于与内部系统或合作伙伴集成。"
+      }
+    },
+    "dev": {
+      "title": "开发者与本地环境",
+      "frontendUrl": "前端开发地址",
+      "apiPrefix": "API 前缀",
+      "apiDocs": "接口文档",
+      "currentSession": "当前会话",
+      "loggedIn": "已登录",
+      "notLoggedIn": "未登录",
+      "goLogin": "去登录"
+    }
+  },
+  "excel": {
+    "import": {
+      "onlyXlsx": "仅支持上传 .xlsx 文件",
+      "readFailed": "无法读取文件",
+      "success": "上传成功",
+      "failed": "上传失败，请稍后重试",
+      "dragText": "点击或拖拽 .xlsx 文件到此区域",
+      "dragHint": "每次仅可上传 1 个文件，格式为 Excel（.xlsx）",
+      "selectFile": "选择 .xlsx 文件",
+      "downloadTemplate": "下载模板"
+    },
+    "export": {
+      "button": "导出 Excel",
+      "success": "导出成功",
+      "failed": "导出失败，请稍后重试"
+    }
+  },
+  "apiErrors": {
+    "fallback": "请求失败，请稍后重试",
+    "fields": {
+      "code": "代码",
+      "detail": "详情",
+      "email": "邮箱",
+      "name": "名称",
+      "nonFieldErrors": "错误",
+      "password": "密码",
+      "path": "前端路由",
+      "phone": "联系电话",
+      "slug": "URL 标识",
+      "title": "标题",
+      "username": "用户名"
+    }
+  },
+  "dashboard": {
+    "title": "工作台",
+    "subtitle": "欢迎回来，以下是今日业务总览。",
+    "description": "面向中国外贸公司的 SaaS 运营后台，集中管理公司、成员、产品、询盘、客户和报价。",
+    "quickAccess": "快捷入口",
+    "todayOps": "今日运营",
+    "responseRate": "询盘 24 小时响应率",
+    "profileCompleteness": "产品资料完整度",
+    "portalLabel": "门户首页：",
+    "backToSite": "返回官网",
+    "metrics": {
+      "tenants": "入驻公司",
+      "members": "活跃成员",
+      "inquiries": "本月询盘",
+      "quoteRate": "报价成交率",
+      "revenue": "销售额",
+      "monthlyRevenue": "本月销售额",
+      "orders": "新订单",
+      "newOrders": "新增订单",
+      "newInquiries": "新增询盘",
+      "shipments": "在途货物",
+      "inTransit": "运输中"
+    },
+    "trend": {
+      "title": "销售趋势",
+      "sales": "销售额",
+      "orders": "订单量",
+      "viewDetail": "查看详情"
+    },
+    "recentOrders": "最近订单",
+    "table": {
+      "orderNo": "订单号",
+      "customer": "客户",
+      "market": "国家/地区",
+      "amount": "金额",
+      "status": "状态"
+    },
+    "status": {
+      "completed": "已完成",
+      "processing": "处理中",
+      "pending": "待处理"
+    },
+    "todos": {
+      "followUp": "跟进德国客户紧急询盘",
+      "verifyPayment": "核对报价单 #TF-20260403 回款",
+      "updateCatalog": "更新多语言产品目录"
+    },
+    "ops": {
+      "todayTodo": "今日待办"
+    },
+    "kpi": {
+      "title": "关键指标",
+      "profit": "毛利率",
+      "fulfillment": "准时交付率",
+      "growth": "环比增长"
+    },
+    "bottom": {
+      "quickTitle": "快捷操作",
+      "regionTitle": "销售区域分布",
+      "activityTitle": "客户动态",
+      "activitySub": "实时客户行为追踪",
+      "viewAll": "查看全部动态",
+      "quickActions": {
+        "newInquiry": "新建询价单",
+        "sendQuote": "发送询盘",
+        "addProduct": "添加产品",
+        "followCustomer": "跟进客户",
+        "logistics": "物流查询",
+        "settlement": "汇率换算"
+      },
+      "region": {
+        "na": "北美",
+        "eu": "欧洲",
+        "asia": "亚太",
+        "middleEast": "中东",
+        "other": "其他"
+      },
+      "activity": {
+        "sentInquiry": "发送了新的询盘",
+        "viewedCatalog": "查看了产品目录",
+        "downloadedQuote": "下载了报价单",
+        "createdOrder": "提交了新订单",
+        "time": {
+          "5m": "5分钟前",
+          "15m": "15分钟前",
+          "1h": "1小时前",
+          "2h": "2小时前"
+        }
+      }
+    },
+    "links": {
+      "companies": "公司管理",
+      "members": "成员管理",
+      "products": "产品管理",
+      "inquiries": "询盘管理",
+      "customers": "客户管理",
+      "quotations": "报价管理"
+    }
+  },
+  "site": {
+    "configListTitle": "独立站基础配置",
+    "actions": {
+      "createConfig": "新增独立站配置",
+      "editConfig": "编辑独立站配置"
+    },
+    "fields": {
+      "tenant": "公司",
+      "siteName": "站点名称",
+      "domain": "域名",
+      "logoUrl": "Logo 地址",
+      "defaultLanguage": "默认语言",
+      "defaultCurrency": "默认币种",
+      "contactAddress": "公司地址",
+      "contactPhone": "联系电话",
+      "contactEmail": "联系邮箱",
+      "aboutTitle": "关于我们页面标题",
+      "aboutIntro": "关于我们页面副标题",
+      "aboutBody": "公司简介正文"
+    },
+    "validation": {
+      "tenantRequired": "请选择公司"
+    },
+    "heroCarousel": {
+      "listTitle": "首页轮播图",
+      "configCardTitle": "首页轮播图",
+      "configCardDesc": "独立访客站首页顶部轮播的图片与跳转。幻灯片按访客语言（中文 zh-hans / 英文 en）展示，规则与导航菜单一致。",
+      "openManage": "管理轮播条目",
+      "actions": {
+        "create": "新增幻灯片",
+        "edit": "编辑幻灯片"
+      },
+      "fields": {
+        "imageUrl": "图片 URL",
+        "subtitle": "副标题",
+        "linkUrl": "跳转（完整 URL 或站内路径）"
+      },
+      "placeholders": {
+        "linkUrl": "例如 /products 或 https://example.com"
+      },
+      "validation": {
+        "imageRequired": "请输入图片 URL"
+      }
+    },
+    "homeSpotlight": {
+      "listTitle": "首页主推位（最多 8 格）",
+      "configCardTitle": "首页主推位",
+      "configCardDesc": "轮播下方一排主推卡片：每个格子绑定站内商品，或使用「供应商落地页 + 封面图 + 标题」（与 Achievers automation 表格导入一致）。位置 0～7 从左到右排列；外链在新标签打开。",
+      "openManage": "管理主推位",
+      "slotOption": "第 {{index}} 格（从左到右）",
+      "actions": {
+        "create": "新增主推位",
+        "edit": "编辑主推位"
+      },
+      "fields": {
+        "product": "商品（可选）",
+        "slotIndex": "位置（0–7）",
+        "supplierPageUrl": "供应商落地页 URL",
+        "spotlightImageUrl": "主推封面图 URL",
+        "spotlightDisplayName": "主推标题"
+      },
+      "validation": {
+        "productRequired": "请选择商品",
+        "slotRequired": "请选择展示位置"
+      }
+    },
+    "featuredCards": {
+      "listTitle": "首页精选产品卡片",
+      "configCardTitle": "精选产品网格",
+      "configCardDesc": "首页「精选核心产品」区域：每张卡片可绑定站内商品（或外链+配图+标题）；配置可见行后，访客端由首页精选产品接口返回列表。可为卡片设置 HOT/NEW 角标。清空或未配置时回落为站内上架商品列表。",
+      "openManage": "管理精选卡片",
+      "actions": {
+        "create": "新增精选卡片",
+        "edit": "编辑精选卡片"
+      },
+      "fields": {
+        "product": "商品（可选）",
+        "productDetailUrl": "商品详情页 URL",
+        "cardImageUrl": "卡片配图 URL",
+        "cardTitle": "卡片标题",
+        "cardSummary": "副标题 / 摘要",
+        "cardBadge": "首页 Landing 角标",
+        "sortOrder": "排序（0–63）"
+      },
+      "validation": {
+        "sortRequired": "请输入排序序号"
+      },
+      "badgeOptions": {
+        "none": "无",
+        "hot": "热门",
+        "new": "新品"
+      }
+    },
+    "partnerShowcase": {
+      "configCardTitle": "产品页合作商展示",
+      "configCardDesc": "展示在独立站「全部产品」列表上方的合作商专区：每个专区标题可跳转到供应商落地页，下方最多四张外链商品卡片（与 achievers-automation3.xlsx 一致）。请先维护区块，再在各区块下维护条目。",
+      "openManageBlocks": "管理合作商区块",
+      "openManageItems": "管理展示条目",
+      "blocks": {
+        "listTitle": "产品页合作商区块",
+        "actions": {
+          "create": "新增区块",
+          "edit": "编辑区块"
+        },
+        "fields": {
+          "partnerCompany": "合作商（可选）",
+          "columnHeading": "区块标题",
+          "supplierPageUrl": "供应商落地页 URL",
+          "productCountLabel": "数量文案（可选）",
+          "sortOrder": "排序（0–511）"
+        },
+        "validation": {
+          "headingRequired": "请输入区块标题",
+          "supplierUrlRequired": "请输入供应商链接",
+          "sortRequired": "请输入排序序号"
+        }
+      },
+      "items": {
+        "listTitle": "合作商展示条目",
+        "actions": {
+          "create": "新增条目",
+          "edit": "编辑条目"
+        },
+        "fields": {
+          "block": "所属区块",
+          "slotIndex": "槽位（0–3）",
+          "detailUrl": "商品详情 URL",
+          "imageUrl": "配图 URL",
+          "title": "标题"
+        },
+        "validation": {
+          "blockRequired": "请选择合作商区块",
+          "slotRequired": "请选择槽位",
+          "detailRequired": "请输入详情链接",
+          "imageRequired": "请输入配图链接",
+          "titleRequired": "请输入标题"
+        }
+      }
+    },
+    "privacyPolicy": {
+      "listTitle": "独立站隐私政策",
+      "openManage": "管理隐私政策",
+      "actions": {
+        "create": "新增章节",
+        "edit": "编辑章节"
+      },
+      "fields": {
+        "title": "章节标题",
+        "body": "章节正文",
+        "sortOrder": "排序（小→前）"
+      },
+      "validation": {
+        "titleRequired": "请输入章节标题",
+        "bodyRequired": "请输入章节正文",
+        "sortRequired": "请输入排序序号"
+      }
+    },
+    "partner": {
+      "actions": {
+        "create": "新增合作商",
+        "edit": "编辑合作商"
+      },
+      "fields": {
+        "tenant": "所属外贸商",
+        "name": "合作商名称",
+        "shortName": "简称",
+        "country": "国家/地区",
+        "website": "官网",
+        "logoUrl": "Logo 地址",
+        "contactName": "联系人",
+        "contactEmail": "联系邮箱",
+        "contactPhone": "联系电话",
+        "address": "地址",
+        "description": "介绍"
+      },
+      "validation": {
+        "tenantRequired": "请选择公司",
+        "nameRequired": "请输入合作商名称"
+      }
+    },
+    "category": {
+      "listTitle": "独立站类目管理",
+      "actions": {
+        "create": "新增类目",
+        "edit": "编辑类目"
+      },
+      "fields": {
+        "brand": "品牌",
+        "parent": "上级类目",
+        "description": "描述",
+        "externalSlug": "外部站点标识"
+      },
+      "validation": {
+        "partnerRequired": "请选择合作商",
+        "brandRequired": "请选择品牌",
+        "nameRequired": "请输入类目名称",
+        "slugRequired": "请输入 URL 标识"
+      }
+    },
+    "product": {
+      "actions": {
+        "create": "新增合作商产品",
+        "edit": "编辑合作商产品"
+      },
+      "fields": {
+        "listingStatus": "上架状态"
+      },
+      "status": {
+        "draft": "草稿",
+        "active": "上架",
+        "archived": "下架"
+      },
+      "validation": {
+        "partnerRequired": "请选择合作商",
+        "coverRequired": "请输入封面图片地址",
+        "videoRequired": "请输入视频地址"
+      }
+    },
+    "nav": {
+      "listTitle": "独立站导航菜单",
+      "actions": {
+        "create": "新增导航菜单",
+        "edit": "编辑导航菜单"
+      },
+      "fields": {
+        "site": "独立站",
+        "parent": "上级菜单",
+        "title": "菜单名称",
+        "titleZhOptional": "中文名称（可选，供其它语种对照）",
+        "titleEnOptional": "英文名称（可选，供其它语种对照）",
+        "location": "展示位置",
+        "targetType": "跳转类型",
+        "targetValue": "跳转值",
+        "icon": "图标",
+        "partnerCompanyColumn": "合作商栏目",
+        "menuLanguage": "菜单语言",
+        "openInNewTab": "新窗口打开",
+        "isVisible": "是否展示"
+      },
+      "location": {
+        "header": "顶部导航",
+        "footer": "底部导航",
+        "mobile": "移动端导航"
+      },
+      "language": {
+        "zhHans": "简体中文（zh-hans）",
+        "en": "英语（en）"
+      },
+      "placeholders": {
+        "titleMatchesLanguage": "须与上方菜单语言一致；菜单语言为英语时请填写英文",
+        "titleZhOptional": "可选：简体中文，用于与其它语种对照",
+        "titleEnOptional": "可选：英文，用于与其它语种对照"
+      },
+      "target": {
+        "home": "首页",
+        "page": "页面",
+        "productCategory": "产品分类",
+        "product": "产品详情",
+        "externalUrl": "外部链接",
+        "customPath": "自定义路径"
+      },
+      "validation": {
+        "siteRequired": "请选择独立站",
+        "languageRequired": "请选择菜单语言",
+        "titleRequired": "请输入菜单名称",
+        "titleOrAltRequired": "请填写与菜单语言一致的菜单名称，或在可选的中/英文对照字段中填写对应文案",
+        "locationRequired": "请选择展示位置",
+        "targetTypeRequired": "请选择跳转类型"
+      }
+    },
+    "footerModules": {
+      "pageTitle": "页脚模块",
+      "intro": "对照门户页脚：多列链接由「导航菜单」中展示位置为「底部导航」的树形菜单生成；底部隐私链接与版权文案在此维护。",
+      "emptySite": "尚未创建独立站，请先在「基础配置」中新增独立站。",
+      "saveBar": "底部信息条",
+      "fields": {
+        "privacyUrl": "隐私政策链接",
+        "tagline": "站点标语（供应商定位等）",
+        "copyright": "版权声明"
+      },
+      "save": "保存底部信息",
+      "openNavMenus": "打开导航菜单（配置页脚各列链接）",
+      "openPartners": "合作商管理",
+      "openProducts": "产品管理",
+      "modulesTitle": "模块说明",
+      "about": {
+        "title": "关于我们",
+        "body": "在导航菜单中新增一条「底部导航」菜单项作为父级，标题如「关于我们」；其子菜单对应 Factory Tour、Quality Control 等链接（跳转类型可为自定义路径或站内页面）。"
+      },
+      "partner": {
+        "title": "合作商产品列",
+        "body": "每个合作商占一列：父级菜单选「底部导航」，标题写合作商展示名称；将「合作商栏目」选为该合作商；子菜单每条指向一个产品（跳转类型选「产品详情」，跳转值为产品 ID）。合作商与产品请先在对应菜单维护。"
+      },
+      "contact": {
+        "title": "联系我们",
+        "body": "与「关于我们」相同方式：父级如「联系我们」，子级为 Contact Us、Chat Now、邮箱、站点地图、移动站点等（外部链接或自定义路径）。"
+      },
+      "bottomStrip": {
+        "title": "底部版权条",
+        "body": "隐私政策链接、站点标语与版权声明使用上方表单保存；前台通常渲染在页脚最下方一行。"
+      }
+    }
+  },
+  "settings": {
+    "title": "系统设置",
+    "description": "选择界面主色，将同步到 Ant Design 与顶部导航等自定义样式。预设来自 Ant Design 经典配色；重置后恢复为构建环境变量 ",
+    "themeColor": "主题色",
+    "colorPicker": "取色器",
+    "quickPresets": "快速预设",
+    "resetDefaultColor": "恢复默认主色",
+    "descriptionSuffix": " 的值。",
+    "themePresets": {
+      "daybreakBlue": "拂晓蓝",
+      "skyBlue": "天蓝",
+      "dustRed": "薄暮",
+      "volcano": "火山",
+      "sunsetOrange": "日暮",
+      "cyan": "明青",
+      "polarGreen": "极光绿",
+      "geekBlue": "极客蓝",
+      "goldenPurple": "酱紫"
+    }
+  },
+  "company": {
+    "actions": {
+      "create": "新增公司",
+      "edit": "编辑公司"
+    },
+    "fields": {
+      "name": "公司名称",
+      "code": "公司代码",
+      "address": "公司地址",
+      "contactName": "联系人",
+      "contactPhone": "联系电话",
+      "contactEmail": "联系邮箱",
+      "primaryAdmin": "主管理员",
+      "subscriptionStart": "服务开始",
+      "subscriptionExpire": "订阅到期",
+      "maxMembers": "账号上限",
+      "activeMembers": "当前成员",
+      "storageQuotaMb": "容量上限(MB)",
+      "storageUsedMb": "已用容量(MB)",
+      "lockReason": "锁定原因"
+    },
+    "validation": {
+      "nameRequired": "请输入公司名称",
+      "codeRequired": "请输入公司代码",
+      "maxMembersRequired": "请输入员工账号上限",
+      "storageQuotaRequired": "请输入附件容量上限",
+      "storageUsedRequired": "请输入已用容量",
+      "statusRequired": "请选择启用状态"
+    },
+    "status": {
+      "expired": "已到期"
+    }
+  },
+  "member": {
+    "actions": {
+      "create": "新增成员",
+      "edit": "编辑成员"
+    },
+    "fields": {
+      "tenant": "公司",
+      "user": "用户",
+      "title": "职位/备注",
+      "department": "部门",
+      "reportsTo": "直属上级",
+      "status": "成员状态",
+      "invitedBy": "邀请人",
+      "roles": "角色"
+    },
+    "validation": {
+      "tenantRequired": "请选择公司",
+      "userRequired": "请选择用户",
+      "statusRequired": "请选择成员状态"
+    },
+    "status": {
+      "invited": "已邀请",
+      "active": "在册",
+      "suspended": "已暂停"
+    },
+    "fallbackLabel": "成员 #{{id}}"
+  },
+  "product": {
+    "actions": {
+      "create": "新增产品",
+      "edit": "编辑产品"
+    },
+    "fields": {
+      "sku": "型号/SKU",
+      "name": "产品名称",
+      "slug": "URL 标识",
+      "category": "类目",
+      "partnerCompany": "合作商",
+      "originCountry": "原产地",
+      "summary": "摘要",
+      "coverImageUrl": "封面图片",
+      "videoUrl": "视频地址",
+      "externalId": "外部 ID"
+    },
+    "validation": {
+      "nameRequired": "请输入产品名称",
+      "slugRequired": "请输入 URL 标识",
+      "categoryRequired": "请选择类目",
+      "statusRequired": "请选择状态"
+    },
+    "status": {
+      "draft": "草稿",
+      "active": "上架",
+      "archived": "归档"
+    }
+  },
+  "customer": {
+    "listTitle": "客户管理",
+    "actions": {
+      "create": "新增客户",
+      "edit": "编辑客户"
+    },
+    "fields": {
+      "tenant": "公司",
+      "name": "客户姓名",
+      "companyName": "客户公司",
+      "contactPerson": "联系人",
+      "country": "国家",
+      "email": "邮箱",
+      "phone": "电话",
+      "address": "地址",
+      "taxNumber": "税号",
+      "creditLimit": "信用额度",
+      "currency": "币种",
+      "whatsapp": "WhatsApp",
+      "source": "来源",
+      "level": "等级",
+      "owner": "负责人"
+    },
+    "placeholders": {
+      "companyName": "搜索客户公司"
+    },
+    "validation": {
+      "tenantRequired": "请选择公司",
+      "nameRequired": "请输入客户姓名",
+      "companyNameRequired": "请输入客户公司",
+      "currencyRequired": "请选择币种",
+      "emailInvalid": "邮箱格式不正确",
+      "levelRequired": "请选择客户等级"
+    },
+    "messages": {
+      "createSuccess": "客户创建成功",
+      "updateSuccess": "客户保存成功",
+      "saveFailed": "保存客户失败",
+      "loadFailed": "加载客户列表失败",
+      "confirmDelete": "确认删除客户 {{name}}？"
+    },
+    "level": {
+      "normal": "普通",
+      "important": "重点"
+    }
+  },
+  "inquiry": {
+    "actions": {
+      "create": "新增询盘",
+      "edit": "编辑询盘"
+    },
+    "fields": {
+      "tenant": "公司",
+      "customer": "客户",
+      "subject": "询盘主题",
+      "productName": "产品",
+      "country": "国家",
+      "source": "来源",
+      "assignee": "负责人"
+    },
+    "validation": {
+      "tenantRequired": "请选择公司",
+      "subjectRequired": "请输入询盘主题",
+      "statusRequired": "请选择状态"
+    },
+    "status": {
+      "new": "新询盘",
+      "contacted": "已联系",
+      "quoted": "已报价",
+      "won": "已成交",
+      "invalid": "无效"
+    },
+    "defaults": {
+      "sourceWebsite": "官网"
+    }
+  },
+  "quotation": {
+    "actions": {
+      "create": "新增报价",
+      "edit": "编辑报价"
+    },
+    "fields": {
+      "tenant": "公司",
+      "quoteNo": "报价单号",
+      "customer": "客户",
+      "inquiry": "询盘",
+      "currency": "币种",
+      "totalAmount": "总额",
+      "tradeTerm": "贸易条款",
+      "validUntil": "有效期至",
+      "owner": "负责人"
+    },
+    "validation": {
+      "tenantRequired": "请选择公司",
+      "quoteNoRequired": "请输入报价单号",
+      "statusRequired": "请选择状态"
+    },
+    "status": {
+      "draft": "草稿",
+      "sent": "已发送",
+      "confirmed": "已确认",
+      "won": "已成交",
+      "lost": "已失效"
+    }
+  },
+  "menu": {
+    "actions": {
+      "create": "新增菜单",
+      "edit": "编辑菜单"
+    },
+    "fields": {
+      "title": "标题",
+      "path": "前端路由",
+      "parent": "上级菜单",
+      "icon": "图标",
+      "permissionCode": "权限码"
+    },
+    "validation": {
+      "titleRequired": "请输入菜单标题",
+      "pathPlaceholder": "如 /admin/products；分组菜单留空",
+      "parentPlaceholder": "根菜单留空",
+      "sortRequired": "请输入排序",
+      "statusRequired": "请选择启用状态"
+    }
+  },
+  "role": {
+    "actions": {
+      "create": "新增角色",
+      "edit": "编辑角色"
+    },
+    "fields": {
+      "code": "角色代码",
+      "name": "角色名称",
+      "description": "说明",
+      "dataScope": "数据权限",
+      "permissions": "权限",
+      "isSystem": "系统内置"
+    },
+    "validation": {
+      "codeRequired": "请输入角色代码",
+      "nameRequired": "请输入角色名称",
+      "scopeRequired": "请选择数据权限",
+      "statusRequired": "请选择启用状态",
+      "systemRequired": "请选择是否系统内置"
+    },
+    "scope": {
+      "own": "本人数据",
+      "department": "部门/下属数据",
+      "tenant": "公司全部数据",
+      "all": "平台全部数据"
+    }
+  },
+  "user": {
+    "actions": {
+      "create": "新增用户",
+      "edit": "编辑用户"
+    },
+    "fields": {
+      "username": "用户名",
+      "email": "邮箱",
+      "password": "密码",
+      "firstName": "名",
+      "lastName": "姓",
+      "userKind": "身份类型",
+      "isStaff": "后台登录",
+      "defaultTenant": "默认公司",
+      "roles": "角色"
+    },
+    "validation": {
+      "usernameRequired": "请输入用户名",
+      "emailRequired": "请输入邮箱",
+      "passwordPlaceholder": "编辑时留空表示不修改密码",
+      "userKindRequired": "请选择身份类型",
+      "statusRequired": "请选择启用状态",
+      "isStaffRequired": "请选择后台登录权限"
+    },
+    "kind": {
+      "platform": "平台运营方",
+      "tenant": "企业用户",
+      "platformShort": "平台",
+      "tenantShort": "企业"
+    }
+  },
+  "approval": {
+    "tenantApplication": "公司入驻审批",
+    "userRegistration": "用户注册审批",
+    "actions": {
+      "approve": "通过",
+      "reject": "拒绝"
+    },
+    "status": {
+      "pending": "待审核",
+      "approved": "已通过",
+      "rejected": "已拒绝"
+    },
+    "fields": {
+      "appliedAt": "申请时间",
+      "reviewedAt": "审核时间",
+      "rejectReason": "拒绝原因",
+      "adminUsername": "管理员账号",
+      "adminEmail": "管理员邮箱",
+      "storageMb": "容量(MB)"
+    },
+    "messages": {
+      "userApproved": "已通过用户注册申请",
+      "userRejected": "已拒绝用户注册申请",
+      "tenantApproved": "已通过公司入驻申请",
+      "tenantRejected": "已拒绝公司入驻申请",
+      "reviewRejectReason": "运营审核拒绝"
+    }
+  },
+  "business": {
+    "listSuffix": "列表",
+    "monthlyGoalProgress": "本月目标完成度",
+    "operationTips": "运营提示",
+    "nextStep": "下一步",
+    "defaultNextStep": "先完成基础数据，再接入真实业务 API。",
+    "quickActions": "快捷操作",
+    "totalCount": "共 {{count}} 条"
+  },
+  "vat": {
+    "listTitle": "VAT 税率",
+    "actions": {
+      "create": "新增税率",
+      "edit": "编辑税率"
+    },
+    "fields": {
+      "countryCode": "国家代码",
+      "name": "税率名称",
+      "rate": "税率(%)",
+      "priceMode": "价格模式",
+      "effectiveFrom": "生效开始",
+      "effectiveTo": "生效结束"
+    },
+    "priceMode": {
+      "inclusive": "含税",
+      "exclusive": "不含税"
+    },
+    "validation": {
+      "countryRequired": "请输入国家代码",
+      "nameRequired": "请输入税率名称",
+      "rateRequired": "请输入税率",
+      "effectiveFromRequired": "请选择生效开始日期",
+      "statusRequired": "请选择状态"
+    }
+  },
+  "consent": {
+    "listTitle": "同意记录",
+    "fields": {
+      "tenant": "公司",
+      "user": "用户",
+      "type": "同意类型",
+      "action": "操作",
+      "policyVersion": "政策版本",
+      "ipAddress": "IP 地址",
+      "userAgent": "User Agent"
+    },
+    "types": {
+      "cookie": "Cookie",
+      "privacyPolicy": "隐私政策",
+      "marketing": "营销同意",
+      "terms": "条款协议"
+    },
+    "actions": {
+      "accepted": "已同意",
+      "revoked": "已撤回",
+      "updated": "已更新"
+    }
+  },
+  "translation": {
+    "productListTitle": "产品翻译",
+    "categoryListTitle": "类目翻译",
+    "actions": {
+      "createProduct": "新增产品翻译",
+      "editProduct": "编辑产品翻译",
+      "createCategory": "新增类目翻译",
+      "editCategory": "编辑类目翻译"
+    },
+    "fields": {
+      "product": "产品",
+      "category": "类目",
+      "language": "语言",
+      "name": "翻译名称",
+      "summary": "翻译摘要",
+      "description": "翻译描述",
+      "seoTitle": "SEO 标题",
+      "seoDescription": "SEO 描述"
+    },
+    "validation": {
+      "productRequired": "请选择产品",
+      "categoryRequired": "请选择类目",
+      "languageRequired": "请选择语言",
+      "nameRequired": "请输入翻译名称"
+    }
+  },
+  "profile": {
+    "countryDefault": "中国",
+    "avatarHelp": "支持 JPG、PNG、GIF、WebP，文件大小不超过 2MB。",
+    "menu": {
+      "basic": "基本设置",
+      "security": "安全设置",
+      "binding": "账号绑定",
+      "notifications": "新消息通知"
+    },
+    "fields": {
+      "bio": "个人简介",
+      "gender": "性别",
+      "countryRegion": "国家/地区",
+      "provinceCity": "所在省市",
+      "address": "街道地址",
+      "phone": "联系电话",
+      "avatarUrl": "头像地址",
+      "avatar": "头像"
+    },
+    "placeholder": {
+      "email": "请输入邮箱",
+      "lastName": "请输入姓",
+      "firstName": "请输入名",
+      "bio": "个人简介",
+      "province": "请选择省",
+      "city": "请选择市",
+      "address": "请输入街道地址",
+      "phone": "请输入联系电话"
+    },
+    "gender": {
+      "unset": "未设置",
+      "male": "男",
+      "female": "女",
+      "other": "其他"
+    },
+    "actions": {
+      "updateBasic": "更新基本信息",
+      "changeAvatar": "更换头像",
+      "setup": "设置",
+      "bind": "绑定",
+      "unbind": "解绑",
+      "edit": "修改"
+    },
+    "messages": {
+      "profileUpdated": "个人信息已更新",
+      "selectImage": "请选择图片文件",
+      "avatarTooLarge": "头像文件不能超过 2MB",
+      "avatarUpdated": "头像已更新",
+      "avatarUploadFailed": "头像上传失败",
+      "passwordUpdated": "密码已更新，请重新登录",
+      "passwordUpdateFailed": "密码修改失败",
+      "bindingOn": "{{provider}}账号已绑定",
+      "bindingOff": "{{provider}}账号已解绑",
+      "notificationOn": "已开启消息通知",
+      "notificationOff": "已关闭消息通知"
+    },
+    "validation": {
+      "emailInvalid": "请输入正确的邮箱地址",
+      "currentPasswordRequired": "请输入当前密码",
+      "newPasswordRequired": "请输入新密码",
+      "passwordMinLength": "密码至少 8 位",
+      "confirmPasswordRequired": "请再次输入新密码",
+      "passwordNotMatch": "两次输入的新密码不一致"
+    },
+    "security": {
+      "password": "账户密码",
+      "passwordStrength": "当前密码强度：强",
+      "securePhone": "密保手机",
+      "boundPhone": "已绑定手机：{{value}}",
+      "unboundPhone": "未绑定手机",
+      "secureQuestion": "密保问题",
+      "secureQuestionDesc": "未设置密保问题，密保问题可有效保护账户安全",
+      "backupEmail": "备用邮箱",
+      "boundEmail": "已绑定邮箱：{{value}}",
+      "unboundEmail": "未绑定邮箱",
+      "mfaDevice": "MFA 设备",
+      "mfaDesc": "未绑定 MFA 设备，绑定后可进行二次确认",
+      "protected": "已保护",
+      "changePassword": "修改账户密码",
+      "currentPassword": "当前密码",
+      "newPassword": "新密码",
+      "confirmPassword": "确认新密码"
+    },
+    "binding": {
+      "taobao": "淘宝",
+      "alipay": "支付宝",
+      "dingtalk": "钉钉",
+      "bindTaobao": "绑定淘宝",
+      "boundTaobao": "当前已绑定淘宝账号",
+      "unboundTaobao": "当前未绑定淘宝账号",
+      "bindAlipay": "绑定支付宝",
+      "boundAlipay": "当前已绑定支付宝账号",
+      "unboundAlipay": "当前未绑定支付宝账号",
+      "bindDingtalk": "绑定钉钉",
+      "boundDingtalk": "当前已绑定钉钉账号",
+      "unboundDingtalk": "当前未绑定钉钉账号"
+    },
+    "notifications": {
+      "userMessages": "用户消息",
+      "userMessagesDesc": "其他用户的消息将以站内信的形式通知",
+      "systemMessages": "系统消息",
+      "systemMessagesDesc": "系统消息将以站内信的形式通知",
+      "todoTasks": "待办任务",
+      "todoTasksDesc": "待办任务将以站内信的形式通知"
+    },
+    "switch": {
+      "on": "开",
+      "off": "关"
+    }
+  },
+  "userManage": {
+    "roles": {
+      "admin": "管理员",
+      "editor": "编辑",
+      "viewer": "只读"
+    },
+    "search": {
+      "keyword": "关键词",
+      "keywordPlaceholder": "用户名 / 昵称 / 邮箱",
+      "onlyActive": "仅看启用",
+      "attachment": "附件（演示 Upload）"
+    },
+    "form": {
+      "usernamePlaceholder": "登录名，唯一",
+      "nickname": "昵称",
+      "nicknameRequired": "请输入昵称",
+      "roleRequired": "请选择角色",
+      "active": "启用账号"
+    },
+    "errors": {
+      "usernameExists": "用户名已存在",
+      "missingId": "缺少 id",
+      "userNotFound": "用户不存在"
+    },
+    "import": {
+      "userA": "导入用户 A",
+      "userB": "导入用户 B"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "zh": "简体中文",
+    "id": "Bahasa Indonesia",
+    "vi": "Tiếng Việt",
+    "ru": "Русский",
+    "de": "Deutsch",
+    "fr": "Français",
+    "es": "Español",
+    "it": "Italiano",
+    "pt": "Português",
+    "pl": "Polski",
+    "nl": "Nederlands",
+    "th": "ไทย"
+  }
+}

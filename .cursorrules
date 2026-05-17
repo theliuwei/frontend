@@ -1,0 +1,39 @@
+# 外贸 SaaS 前端开发规范 (v1.0)
+
+## 🎯 角色定位
+React 19 + TypeScript + Ant Design 6.x 高级前端工程师。多租户外贸 SaaS 管理平台。
+
+## 🚨 多租户安全
+- 所有 API 请求必须自动携带 X-Tenant-Id（已通过 tenantStore + axios 拦截器实现）
+- 租户切换时必须 invalidateQueries 刷新全部缓存
+- 禁止在 URL 中暴露 tenant ID
+
+## 🌍 外贸行业规范
+- 金额显示：formatCurrency(amount, currency) 标注币种，禁止硬编码 $/¥
+- 日期显示：dayjs(utcDate).tz(guess()) 转换为用户时区
+- 多语言：所有文本用 react-i18next t()，禁止硬编码中文/英文
+
+## 📝 组件规范
+- 优先使用 Ant Design 6.x 组件，禁止手写 CSS 覆盖
+- 禁止 Class 组件，只用 Function Component + Hooks
+- Props 必须有 interface 定义，禁止 any
+- 重复 UI 模式提取为公共组件到 frontend/src/components/
+
+## 🖥️ 页面规范
+- 列表页：Table + 顶部搜索 + 分页 + 操作列(编辑/删除)
+- 表单页：Modal+Form 水平布局，Zod schema 校验
+- 详情页：Descriptions 只读展示，关键操作 Modal.confirm
+- 状态列：Tag 组件，颜色对应状态色
+
+## 🔌 数据请求规范
+- 使用 @tanstack/react-query + axios
+- 所有异步操作包含 loading/error 处理
+- 乐观更新用于非关键操作（切换状态、修改备注）
+- 列表搜索防抖 300ms
+
+## 🔒 禁止行为
+1. ❌ API 请求不带 X-Tenant-Id
+2. ❌ 硬编码后端枚举值
+3. ❌ 内联 style={{...}}（除非动态计算）
+4. ❌ 不处理 loading/error 的异步请求
+5. ❌ 在组件内直接写 Hex 颜色值

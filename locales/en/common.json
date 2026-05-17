@@ -1,0 +1,1275 @@
+{
+  "language": "Language",
+  "languageName": "English",
+  "actions": {
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "clear": "Clear",
+    "search": "Search",
+    "reset": "Reset",
+    "close": "Close",
+    "refresh": "Refresh",
+    "expand": "Expand",
+    "collapse": "Collapse"
+  },
+  "messages": {
+    "saveSuccess": "Saved successfully",
+    "createSuccess": "Created successfully",
+    "submitFailed": "Submission failed, please try again later",
+    "deleteSuccess": "Deleted successfully",
+    "deleteFailed": "Delete failed, please try again later"
+  },
+  "adminTable": {
+    "actions": "Actions",
+    "edit": "Edit",
+    "create": "Create",
+    "delete": "Delete",
+    "confirmDeleteTitle": "Confirm deletion",
+    "confirmDeleteContent": "Delete {{count}} records. Continue?",
+    "backToList": "Back to list",
+    "selected": "Selected",
+    "items": "items"
+  },
+  "common": {
+    "listTitle": "List",
+    "yes": "Yes",
+    "no": "No",
+    "unbound": "Unbound"
+  },
+  "form": {
+    "placeholders": {
+      "input": "Please input",
+      "select": "Please select",
+      "uploadDemo": "Select file (demo Upload + getValueFromEvent)"
+    }
+  },
+  "pagination": {
+    "totalRange": "{{start}}-{{end}} of {{total}} items"
+  },
+  "fields": {
+    "id": "ID",
+    "createdAt": "Created At",
+    "updatedAt": "Updated At",
+    "sortOrder": "Sort Order"
+  },
+  "status": {
+    "label": "Status",
+    "enabled": "Enabled",
+    "disabled": "Disabled",
+    "visible": "Visible",
+    "hidden": "Hidden"
+  },
+  "permission": {
+    "deniedTitle": "No Access",
+    "deniedDesc": "You do not have permission to view this page."
+  },
+  "adminLayout": {
+    "home": "Home",
+    "profile": "Profile",
+    "backToPortal": "Back to Portal",
+    "logout": "Logout",
+    "notLoggedIn": "Not Logged In",
+    "user": "User",
+    "emptyMenu": "No menu data. Configure NavMenuItem in Django Admin and run seed command.",
+    "emptyMenuHint": "Run from backend: python manage.py seed_nav_menu. For every tenant schema, use --all-schemas. Tenant accounts should open Admin on their tenant-bound host so RBAC resolves.",
+    "expandSidebar": "Expand sidebar",
+    "collapseSidebar": "Collapse sidebar",
+    "messages": {
+      "loadMenuFailed": "Failed to load menu"
+    }
+  },
+  "menuNav": {
+    "dashboard": "Dashboard",
+    "companies": "Company Management",
+    "members": "Member Management",
+    "products": "Product Management",
+    "inquiries": "Inquiry Management",
+    "customers": "Customer Management",
+    "quotations": "Quotation Management",
+    "settingsGroup": "System Settings",
+    "settingsMenus": "Menu Management",
+    "settingsRoles": "Role Management",
+    "settingsUsers": "User Management",
+    "settingsApprovals": "Approval Management",
+    "settingsVat": "VAT Rates",
+    "settingsConsents": "Consent Logs",
+    "siteGroup": "Independent Site",
+    "siteConfig": "Site Settings",
+    "sitePartners": "Partner Companies",
+    "siteCategories": "Categories",
+    "siteProducts": "Products",
+    "siteHeroCarousel": "Home Carousel",
+    "siteHomeSpotlight": "Home Spotlight Products",
+    "siteFeaturedCards": "Home Featured Products",
+    "sitePartnerShowcaseBlocks": "Product Page Partner Sections",
+    "sitePartnerShowcaseItems": "Product Page Partner Items",
+    "siteFooter": "Footer modules",
+    "siteNavMenus": "Navigation Menu"
+  },
+  "themeToggle": {
+    "light": "Light",
+    "dark": "Dark",
+    "aria": {
+      "darkToLight": "Currently dark mode, switch to light mode",
+      "lightToDark": "Currently light mode, switch to dark mode"
+    }
+  },
+  "publicLayout": {
+    "admin": "Admin Console",
+    "loggedIn": "Signed in",
+    "logout": "Logout",
+    "tenantApply": "Tenant Apply",
+    "login": "Login",
+    "register": "Register"
+  },
+  "login": {
+    "title": "Login",
+    "fields": {
+      "username": "Username",
+      "password": "Password"
+    },
+    "placeholders": {
+      "username": "Username",
+      "password": "Password"
+    },
+    "validation": {
+      "usernameRequired": "Please input username",
+      "passwordRequired": "Please input password"
+    },
+    "actions": {
+      "submit": "Login",
+      "register": "Register"
+    },
+    "messages": {
+      "success": "Login successful",
+      "failed": "Login failed"
+    },
+    "noAccount": "No account yet?"
+  },
+  "register": {
+    "title": "Register",
+    "description": "Your account will be pending approval after submission. You can login after admin approval.",
+    "fields": {
+      "username": "Username",
+      "email": "Email",
+      "firstNameOptional": "First Name (Optional)",
+      "lastNameOptional": "Last Name (Optional)",
+      "password": "Password",
+      "passwordConfirm": "Confirm Password"
+    },
+    "placeholders": {
+      "username": "Username for login",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "password": "At least 8 characters",
+      "passwordConfirm": "Input password again"
+    },
+    "validation": {
+      "usernameRequired": "Please input username",
+      "emailRequired": "Please input email",
+      "emailInvalid": "Invalid email format",
+      "passwordRequired": "Please set password",
+      "passwordMin": "Password must be at least 8 characters",
+      "passwordConfirmRequired": "Please input password confirmation",
+      "passwordMismatch": "Passwords do not match"
+    },
+    "actions": {
+      "submit": "Register",
+      "login": "Login"
+    },
+    "messages": {
+      "failed": "Register failed",
+      "submitted": "Registration request submitted"
+    },
+    "hasAccount": "Already have an account?"
+  },
+  "tenantApply": {
+    "title": "Tenant Application",
+    "description": "Please fill company profile and primary admin account. After approval, tenant and admin role will be created automatically.",
+    "fields": {
+      "companyName": "Company Name",
+      "companyCode": "Company Code",
+      "companyAddress": "Company Address",
+      "contactName": "Contact Name",
+      "contactPhone": "Contact Phone",
+      "contactEmail": "Contact Email",
+      "adminUsername": "Primary Admin Username",
+      "adminEmail": "Primary Admin Email",
+      "adminFirstName": "Primary Admin First Name",
+      "adminLastName": "Primary Admin Last Name",
+      "adminPhone": "Primary Admin Phone",
+      "adminPassword": "Primary Admin Initial Password",
+      "passwordConfirm": "Confirm Password",
+      "requestedMaxMembers": "Requested Max Members",
+      "requestedStorageQuota": "Requested Storage Quota (MB)"
+    },
+    "placeholders": {
+      "companyName": "e.g. Shenzhen Trade Co., Ltd.",
+      "companyCode": "e.g. shenzhen-trade",
+      "companyAddress": "Input company registered/office address",
+      "contactName": "Contact person name",
+      "contactPhone": "Contact phone",
+      "adminUsername": "Username for login",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "password": "At least 8 characters",
+      "passwordConfirm": "Input password again"
+    },
+    "validation": {
+      "companyNameRequired": "Please input company name",
+      "companyCodeRequired": "Please input company code",
+      "emailInvalid": "Invalid email format",
+      "adminUsernameRequired": "Please input primary admin username",
+      "adminEmailRequired": "Please input primary admin email",
+      "adminPasswordRequired": "Please set primary admin password",
+      "passwordMin": "Password must be at least 8 characters",
+      "passwordConfirmRequired": "Please input password confirmation",
+      "passwordMismatch": "Passwords do not match",
+      "maxMembersRequired": "Please input max members",
+      "storageRequired": "Please input storage quota"
+    },
+    "actions": {
+      "submit": "Submit Application",
+      "login": "Login"
+    },
+    "messages": {
+      "success": "Application submitted. Company account will be enabled after approval.",
+      "failed": "Failed to submit tenant application"
+    },
+    "hasAccount": "Already have an account?"
+  },
+  "home": {
+    "badge": "Achievers Automation",
+    "title": "Industrial Automation Product & Content Portal",
+    "subtitle": "A unified entry for product content, brand info, team collaboration, and open APIs.",
+    "actions": {
+      "enterAdmin": "Enter Admin",
+      "logout": "Logout",
+      "login": "Login",
+      "register": "Register"
+    },
+    "coreTitle": "Core Capabilities",
+    "coreDesc": "Capability modules aligned with backend API, can be gradually opened by role.",
+    "features": {
+      "products": {
+        "title": "Products & Catalog",
+        "desc": "Manage product models, categories and display content in one place."
+      },
+      "brand": {
+        "title": "Brand & Content",
+        "desc": "Centralize brand, about and contact content with consistency."
+      },
+      "security": {
+        "title": "Permission & Security",
+        "desc": "RBAC + JWT with fine-grained permission control."
+      },
+      "api": {
+        "title": "Open API",
+        "desc": "Standard REST APIs and online docs for integrations."
+      }
+    },
+    "dev": {
+      "title": "Developer & Local Environment",
+      "frontendUrl": "Frontend Dev URL",
+      "apiPrefix": "API Prefix",
+      "apiDocs": "API Docs",
+      "currentSession": "Current Session",
+      "loggedIn": "Signed in",
+      "notLoggedIn": "Not signed in",
+      "goLogin": "Go Login"
+    }
+  },
+  "excel": {
+    "import": {
+      "onlyXlsx": "Only .xlsx files are supported",
+      "readFailed": "Cannot read file",
+      "success": "Upload successful",
+      "failed": "Upload failed, please try again later",
+      "dragText": "Click or drag .xlsx file to this area",
+      "dragHint": "Only 1 file per upload, Excel format (.xlsx)",
+      "selectFile": "Select .xlsx file",
+      "downloadTemplate": "Download template"
+    },
+    "export": {
+      "button": "Export Excel",
+      "success": "Export successful",
+      "failed": "Export failed, please try again later"
+    }
+  },
+  "apiErrors": {
+    "fallback": "Request failed, please try again later",
+    "fields": {
+      "code": "Code",
+      "detail": "Detail",
+      "email": "Email",
+      "name": "Name",
+      "nonFieldErrors": "Error",
+      "password": "Password",
+      "path": "Frontend Route",
+      "phone": "Phone",
+      "slug": "URL Slug",
+      "title": "Title",
+      "username": "Username"
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Welcome back. Here is your business snapshot today.",
+    "description": "SaaS admin panel for trade teams to manage tenants, members, products, inquiries, customers, and quotations.",
+    "quickAccess": "Quick Access",
+    "todayOps": "Today Operations",
+    "responseRate": "24h Inquiry Response Rate",
+    "profileCompleteness": "Product Profile Completeness",
+    "portalLabel": "Portal: ",
+    "backToSite": "Back to Site",
+    "metrics": {
+      "tenants": "Tenants",
+      "members": "Active Members",
+      "inquiries": "Monthly Inquiries",
+      "quoteRate": "Quote Win Rate",
+      "revenue": "Revenue",
+      "monthlyRevenue": "This month",
+      "orders": "Orders",
+      "newOrders": "New orders",
+      "newInquiries": "New inquiries",
+      "shipments": "Shipments",
+      "inTransit": "In transit"
+    },
+    "trend": {
+      "title": "Sales Trend",
+      "sales": "Sales",
+      "orders": "Orders",
+      "viewDetail": "View details"
+    },
+    "recentOrders": "Recent Orders",
+    "table": {
+      "orderNo": "Order No.",
+      "customer": "Customer",
+      "market": "Market/Region",
+      "amount": "Amount",
+      "status": "Status"
+    },
+    "status": {
+      "completed": "Completed",
+      "processing": "Processing",
+      "pending": "Pending"
+    },
+    "todos": {
+      "followUp": "Follow up urgent inquiry from Germany",
+      "verifyPayment": "Verify payment for quotation #TF-20260403",
+      "updateCatalog": "Update localized product catalog"
+    },
+    "ops": {
+      "todayTodo": "Today's todo"
+    },
+    "kpi": {
+      "title": "Key KPIs",
+      "profit": "Gross Profit Margin",
+      "fulfillment": "On-time Fulfillment",
+      "growth": "MoM Growth"
+    },
+    "bottom": {
+      "quickTitle": "Quick Actions",
+      "regionTitle": "Sales Region Distribution",
+      "activityTitle": "Customer Activity",
+      "activitySub": "Realtime behavior tracking",
+      "viewAll": "View all activities",
+      "quickActions": {
+        "newInquiry": "New Inquiry",
+        "sendQuote": "Send Quote",
+        "addProduct": "Add Product",
+        "followCustomer": "Follow Customer",
+        "logistics": "Logistics",
+        "settlement": "Settlement"
+      },
+      "region": {
+        "na": "North America",
+        "eu": "Europe",
+        "asia": "Asia Pacific",
+        "middleEast": "Middle East",
+        "other": "Other"
+      },
+      "activity": {
+        "sentInquiry": "sent a new inquiry",
+        "viewedCatalog": "viewed product catalog",
+        "downloadedQuote": "downloaded quotation",
+        "createdOrder": "created an order",
+        "time": {
+          "5m": "5 minutes ago",
+          "15m": "15 minutes ago",
+          "1h": "1 hour ago",
+          "2h": "2 hours ago"
+        }
+      }
+    },
+    "links": {
+      "companies": "Company Management",
+      "members": "Member Management",
+      "products": "Product Management",
+      "inquiries": "Inquiry Management",
+      "customers": "Customer Management",
+      "quotations": "Quotation Management"
+    }
+  },
+  "site": {
+    "configListTitle": "Independent Site Settings",
+    "actions": {
+      "createConfig": "Create Site Settings",
+      "editConfig": "Edit Site Settings"
+    },
+    "fields": {
+      "tenant": "Company",
+      "siteName": "Site Name",
+      "domain": "Domain",
+      "logoUrl": "Logo URL",
+      "defaultLanguage": "Default Language",
+      "defaultCurrency": "Default Currency",
+      "contactAddress": "Address",
+      "contactPhone": "Phone",
+      "contactEmail": "Email",
+      "aboutTitle": "About Page Title",
+      "aboutIntro": "About Page Subtitle",
+      "aboutBody": "Company Description"
+    },
+    "validation": {
+      "tenantRequired": "Please select company"
+    },
+    "privacyPolicy": {
+      "listTitle": "Storefront Privacy Policy",
+      "openManage": "Manage privacy policy",
+      "actions": {
+        "create": "Create section",
+        "edit": "Edit section"
+      },
+      "fields": {
+        "title": "Section title",
+        "body": "Section body",
+        "sortOrder": "Sort order (lower first)"
+      },
+      "validation": {
+        "titleRequired": "Please enter the section title",
+        "bodyRequired": "Please enter the section body",
+        "sortRequired": "Please enter the sort order"
+      }
+    },
+    "partner": {
+      "actions": {
+        "create": "Create Partner Company",
+        "edit": "Edit Partner Company"
+      },
+      "fields": {
+        "tenant": "Owning Trader",
+        "name": "Partner Name",
+        "shortName": "Short Name",
+        "country": "Country/Region",
+        "website": "Website",
+        "logoUrl": "Logo URL",
+        "contactName": "Contact Name",
+        "contactEmail": "Contact Email",
+        "contactPhone": "Contact Phone",
+        "address": "Address",
+        "description": "Description"
+      },
+      "validation": {
+        "tenantRequired": "Please select company",
+        "nameRequired": "Please input partner name"
+      }
+    },
+    "category": {
+      "listTitle": "Independent Site Categories",
+      "actions": {
+        "create": "Create Category",
+        "edit": "Edit Category"
+      },
+      "fields": {
+        "brand": "Brand",
+        "parent": "Parent Category",
+        "description": "Description",
+        "externalSlug": "External slug"
+      },
+      "validation": {
+        "partnerRequired": "Please select partner company",
+        "brandRequired": "Please select brand",
+        "nameRequired": "Please input category name",
+        "slugRequired": "Please input URL slug"
+      }
+    },
+    "product": {
+      "actions": {
+        "create": "Create Partner Product",
+        "edit": "Edit Partner Product"
+      },
+      "fields": {
+        "listingStatus": "Listing Status"
+      },
+      "status": {
+        "draft": "Draft",
+        "active": "Listed",
+        "archived": "Unlisted"
+      },
+      "validation": {
+        "partnerRequired": "Please select partner company",
+        "coverRequired": "Please input cover image URL",
+        "videoRequired": "Please input video URL"
+      }
+    },
+    "nav": {
+      "listTitle": "Independent Site Navigation",
+      "actions": {
+        "create": "Create Navigation Item",
+        "edit": "Edit Navigation Item"
+      },
+      "fields": {
+        "site": "Independent Site",
+        "parent": "Parent Menu",
+        "title": "Menu title (site default language)",
+        "location": "Location",
+        "targetType": "Target Type",
+        "targetValue": "Target Value",
+        "icon": "Icon",
+        "partnerCompanyColumn": "Partner column",
+        "menuLanguage": "Menu language",
+        "openInNewTab": "Open In New Tab",
+        "isVisible": "Visible",
+        "titleZhOptional": "Chinese title (optional, cross-language reference)",
+        "titleEnOptional": "English title (optional, cross-language reference)"
+      },
+      "location": {
+        "header": "Header",
+        "footer": "Footer",
+        "mobile": "Mobile"
+      },
+      "language": {
+        "zhHans": "Chinese (Simplified, zh-hans)",
+        "en": "English (en)"
+      },
+      "target": {
+        "home": "Home",
+        "page": "Page",
+        "productCategory": "Product Category",
+        "product": "Product Detail",
+        "externalUrl": "External URL",
+        "customPath": "Custom Path"
+      },
+      "validation": {
+        "siteRequired": "Please select independent site",
+        "languageRequired": "Please select menu language",
+        "titleRequired": "Please input menu title",
+        "locationRequired": "Please select location",
+        "targetTypeRequired": "Please select target type",
+        "titleOrAltRequired": "Please enter a menu title in the same language as the menu, or provide it in the optional Chinese / English reference fields."
+      },
+      "placeholders": {
+        "titleMatchesLanguage": "Must match the menu language above; when the menu language is English, fill in the English title.",
+        "titleZhOptional": "Optional: Simplified Chinese, for cross-language reference.",
+        "titleEnOptional": "Optional: English, for cross-language reference."
+      }
+    },
+    "footerModules": {
+      "pageTitle": "Footer modules",
+      "intro": "Footer columns are built from navigation items whose location is \"Footer\". Privacy link, tagline, and copyright below are stored on the site record.",
+      "emptySite": "No independent site yet. Create one under Site Settings first.",
+      "saveBar": "Bottom strip",
+      "fields": {
+        "privacyUrl": "Privacy policy URL",
+        "tagline": "Site tagline",
+        "copyright": "Copyright notice"
+      },
+      "save": "Save bottom strip",
+      "openNavMenus": "Open navigation (footer links)",
+      "openPartners": "Partner companies",
+      "openProducts": "Products",
+      "modulesTitle": "How each module maps",
+      "about": {
+        "title": "About us",
+        "body": "Create a footer parent item titled e.g. \"About Us\", then child items for Factory Tour, Quality Control (target type: page or custom path)."
+      },
+      "partner": {
+        "title": "Partner product columns",
+        "body": "One column per partner: footer parent with display title; set Partner column to that partner; children point to products (target type Product, value = product ID)."
+      },
+      "contact": {
+        "title": "Contact us",
+        "body": "Same pattern: parent \"Contact us\", children such as Chat, Email, Sitemap, Mobile site (external URL or path)."
+      },
+      "bottomStrip": {
+        "title": "Legal / copyright row",
+        "body": "Use the form above for privacy URL, tagline, and copyright — typically rendered as one line under the link columns."
+      }
+    },
+    "heroCarousel": {
+      "listTitle": "Home Carousel Slides",
+      "configCardTitle": "Home Carousel",
+      "configCardDesc": "Top carousel on the storefront home page: image and click-through link. Slides are shown by visitor language (Simplified Chinese zh-hans / English en), consistent with navigation menu rules.",
+      "openManage": "Manage carousel slides",
+      "actions": {
+        "create": "New slide",
+        "edit": "Edit slide"
+      },
+      "fields": {
+        "imageUrl": "Image URL",
+        "subtitle": "Subtitle",
+        "linkUrl": "Click-through (full URL or in-site path)"
+      },
+      "placeholders": {
+        "linkUrl": "e.g. /products or https://example.com"
+      },
+      "validation": {
+        "imageRequired": "Please enter the image URL"
+      }
+    },
+    "homeSpotlight": {
+      "listTitle": "Home Spotlight Slots (up to 8)",
+      "configCardTitle": "Home Spotlight",
+      "configCardDesc": "Spotlight cards in a single row below the carousel: each slot binds to an in-site product, or uses a supplier landing page + cover image + title (matches Achievers automation import). Slots 0–7 are ordered left to right; external links open in a new tab.",
+      "openManage": "Manage spotlight slots",
+      "slotOption": "Slot {{index}} (left → right)",
+      "actions": {
+        "create": "New spotlight slot",
+        "edit": "Edit spotlight slot"
+      },
+      "fields": {
+        "product": "Product (optional)",
+        "slotIndex": "Slot (0–7)",
+        "supplierPageUrl": "Supplier landing page URL",
+        "spotlightImageUrl": "Spotlight cover image URL",
+        "spotlightDisplayName": "Spotlight title"
+      },
+      "validation": {
+        "productRequired": "Please select a product",
+        "slotRequired": "Please choose a slot"
+      }
+    },
+    "featuredCards": {
+      "listTitle": "Home Featured Product Cards",
+      "configCardTitle": "Featured Product Grid",
+      "configCardDesc": "Home “featured core products” grid: bind an in-catalog product per card or use an external listing (URL + cover + title). When visible rows exist, the public home API returns this curated list as featured products; you can attach HOT / NEW ribbons. Clear or omit cards to fall back to active catalog products.",
+      "openManage": "Manage featured cards",
+      "actions": {
+        "create": "New featured card",
+        "edit": "Edit featured card"
+      },
+      "fields": {
+        "product": "Product (optional)",
+        "productDetailUrl": "Product detail URL",
+        "cardImageUrl": "Card image URL",
+        "cardTitle": "Card title",
+        "cardSummary": "Subtitle / summary",
+        "cardBadge": "Landing badge",
+        "sortOrder": "Sort order (0–63)"
+      },
+      "validation": {
+        "sortRequired": "Please enter the sort order"
+      },
+      "badgeOptions": {
+        "none": "None",
+        "hot": "Hot",
+        "new": "New"
+      }
+    },
+    "partnerShowcase": {
+      "configCardTitle": "Product Page Partner Showcase",
+      "configCardDesc": "Partner sections rendered above the All Products list on the storefront: each section title can link to a supplier landing page, with up to four external product cards underneath (matches achievers-automation3.xlsx). Maintain the sections first, then add items under each section.",
+      "openManageBlocks": "Manage partner sections",
+      "openManageItems": "Manage showcase items",
+      "blocks": {
+        "listTitle": "Product Page Partner Sections",
+        "actions": {
+          "create": "New section",
+          "edit": "Edit section"
+        },
+        "fields": {
+          "partnerCompany": "Partner company (optional)",
+          "columnHeading": "Section heading",
+          "supplierPageUrl": "Supplier landing page URL",
+          "productCountLabel": "Quantity label (optional)",
+          "sortOrder": "Sort order (0–511)"
+        },
+        "validation": {
+          "headingRequired": "Please enter the section heading",
+          "supplierUrlRequired": "Please enter the supplier link",
+          "sortRequired": "Please enter the sort order"
+        }
+      },
+      "items": {
+        "listTitle": "Partner Showcase Items",
+        "actions": {
+          "create": "New item",
+          "edit": "Edit item"
+        },
+        "fields": {
+          "block": "Owning section",
+          "slotIndex": "Slot (0–3)",
+          "detailUrl": "Product detail URL",
+          "imageUrl": "Image URL",
+          "title": "Title"
+        },
+        "validation": {
+          "blockRequired": "Please choose a partner section",
+          "slotRequired": "Please choose a slot",
+          "detailRequired": "Please enter the detail URL",
+          "imageRequired": "Please enter the image URL",
+          "titleRequired": "Please enter the title"
+        }
+      }
+    }
+  },
+  "settings": {
+    "title": "System Settings",
+    "description": "Choose the primary UI color. It syncs to Ant Design and custom styles such as the top navigation. Presets come from classic palettes; reset returns to the build env default ",
+    "themeColor": "Theme Color",
+    "colorPicker": "Color Picker",
+    "quickPresets": "Quick Presets",
+    "resetDefaultColor": "Reset Default Color",
+    "descriptionSuffix": ".",
+    "themePresets": {
+      "daybreakBlue": "Daybreak Blue",
+      "skyBlue": "Sky Blue",
+      "dustRed": "Dust Red",
+      "volcano": "Volcano",
+      "sunsetOrange": "Sunset Orange",
+      "cyan": "Cyan",
+      "polarGreen": "Polar Green",
+      "geekBlue": "Geek Blue",
+      "goldenPurple": "Golden Purple"
+    }
+  },
+  "company": {
+    "actions": {
+      "create": "Create Company",
+      "edit": "Edit Company"
+    },
+    "fields": {
+      "name": "Company Name",
+      "code": "Company Code",
+      "address": "Address",
+      "contactName": "Contact Name",
+      "contactPhone": "Contact Phone",
+      "contactEmail": "Contact Email",
+      "primaryAdmin": "Primary Admin",
+      "subscriptionStart": "Subscription Start",
+      "subscriptionExpire": "Subscription Expires",
+      "maxMembers": "Member Limit",
+      "activeMembers": "Active Members",
+      "storageQuotaMb": "Storage Quota (MB)",
+      "storageUsedMb": "Storage Used (MB)",
+      "lockReason": "Lock Reason"
+    },
+    "validation": {
+      "nameRequired": "Please input company name",
+      "codeRequired": "Please input company code",
+      "maxMembersRequired": "Please input member limit",
+      "storageQuotaRequired": "Please input storage quota",
+      "storageUsedRequired": "Please input storage used",
+      "statusRequired": "Please select status"
+    },
+    "status": {
+      "expired": "Expired"
+    }
+  },
+  "member": {
+    "actions": {
+      "create": "Create Member",
+      "edit": "Edit Member"
+    },
+    "fields": {
+      "tenant": "Company",
+      "user": "User",
+      "title": "Title/Note",
+      "department": "Department",
+      "reportsTo": "Direct Manager",
+      "status": "Member Status",
+      "invitedBy": "Invited By",
+      "roles": "Roles"
+    },
+    "validation": {
+      "tenantRequired": "Please select company",
+      "userRequired": "Please select user",
+      "statusRequired": "Please select member status"
+    },
+    "status": {
+      "invited": "Invited",
+      "active": "Active",
+      "suspended": "Suspended"
+    },
+    "fallbackLabel": "Member #{{id}}"
+  },
+  "product": {
+    "actions": {
+      "create": "Create Product",
+      "edit": "Edit Product"
+    },
+    "fields": {
+      "sku": "SKU/Model",
+      "name": "Product Name",
+      "slug": "URL Slug",
+      "category": "Category",
+      "partnerCompany": "Partner Company",
+      "originCountry": "Origin Country",
+      "summary": "Summary",
+      "coverImageUrl": "Cover Image",
+      "videoUrl": "Video URL",
+      "externalId": "External ID"
+    },
+    "validation": {
+      "nameRequired": "Please input product name",
+      "slugRequired": "Please input URL slug",
+      "categoryRequired": "Please select category",
+      "statusRequired": "Please select status"
+    },
+    "status": {
+      "draft": "Draft",
+      "active": "Active",
+      "archived": "Archived"
+    }
+  },
+  "customer": {
+    "listTitle": "Customer Management",
+    "actions": {
+      "create": "Create Customer",
+      "edit": "Edit Customer"
+    },
+    "fields": {
+      "tenant": "Company",
+      "name": "Customer Name",
+      "companyName": "Customer Company",
+      "contactPerson": "Contact Person",
+      "country": "Country",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "taxNumber": "Tax Number",
+      "creditLimit": "Credit Limit",
+      "currency": "Currency",
+      "whatsapp": "WhatsApp",
+      "source": "Source",
+      "level": "Level",
+      "owner": "Owner"
+    },
+    "placeholders": {
+      "companyName": "Search customer company"
+    },
+    "validation": {
+      "tenantRequired": "Please select company",
+      "nameRequired": "Please input customer name",
+      "companyNameRequired": "Please input customer company",
+      "currencyRequired": "Please select currency",
+      "emailInvalid": "Invalid email format",
+      "levelRequired": "Please select customer level"
+    },
+    "messages": {
+      "createSuccess": "Customer created successfully",
+      "updateSuccess": "Customer saved successfully",
+      "saveFailed": "Failed to save customer",
+      "loadFailed": "Failed to load customers",
+      "confirmDelete": "Delete customer {{name}}?"
+    },
+    "level": {
+      "normal": "Normal",
+      "important": "Important"
+    }
+  },
+  "inquiry": {
+    "actions": {
+      "create": "Create Inquiry",
+      "edit": "Edit Inquiry"
+    },
+    "fields": {
+      "tenant": "Company",
+      "customer": "Customer",
+      "subject": "Subject",
+      "productName": "Product",
+      "country": "Country",
+      "source": "Source",
+      "assignee": "Assignee"
+    },
+    "validation": {
+      "tenantRequired": "Please select company",
+      "subjectRequired": "Please input inquiry subject",
+      "statusRequired": "Please select status"
+    },
+    "status": {
+      "new": "New",
+      "contacted": "Contacted",
+      "quoted": "Quoted",
+      "won": "Won",
+      "invalid": "Invalid"
+    },
+    "defaults": {
+      "sourceWebsite": "Website"
+    }
+  },
+  "quotation": {
+    "actions": {
+      "create": "Create Quotation",
+      "edit": "Edit Quotation"
+    },
+    "fields": {
+      "tenant": "Company",
+      "quoteNo": "Quote No.",
+      "customer": "Customer",
+      "inquiry": "Inquiry",
+      "currency": "Currency",
+      "totalAmount": "Total Amount",
+      "tradeTerm": "Trade Term",
+      "validUntil": "Valid Until",
+      "owner": "Owner"
+    },
+    "validation": {
+      "tenantRequired": "Please select company",
+      "quoteNoRequired": "Please input quote number",
+      "statusRequired": "Please select status"
+    },
+    "status": {
+      "draft": "Draft",
+      "sent": "Sent",
+      "confirmed": "Confirmed",
+      "won": "Won",
+      "lost": "Lost"
+    }
+  },
+  "menu": {
+    "actions": {
+      "create": "Create Menu",
+      "edit": "Edit Menu"
+    },
+    "fields": {
+      "title": "Title",
+      "path": "Route Path",
+      "parent": "Parent Menu",
+      "icon": "Icon",
+      "permissionCode": "Permission Code"
+    },
+    "validation": {
+      "titleRequired": "Please input menu title",
+      "pathPlaceholder": "e.g. /admin/products; leave blank for groups",
+      "parentPlaceholder": "Leave blank for root menu",
+      "sortRequired": "Please input sort order",
+      "statusRequired": "Please select status"
+    }
+  },
+  "role": {
+    "actions": {
+      "create": "Create Role",
+      "edit": "Edit Role"
+    },
+    "fields": {
+      "code": "Role Code",
+      "name": "Role Name",
+      "description": "Description",
+      "dataScope": "Data Scope",
+      "permissions": "Permissions",
+      "isSystem": "Built-in"
+    },
+    "validation": {
+      "codeRequired": "Please input role code",
+      "nameRequired": "Please input role name",
+      "scopeRequired": "Please select data scope",
+      "statusRequired": "Please select status",
+      "systemRequired": "Please select built-in option"
+    },
+    "scope": {
+      "own": "Own Data",
+      "department": "Department/Subordinates",
+      "tenant": "Tenant All Data",
+      "all": "Platform All Data"
+    }
+  },
+  "user": {
+    "actions": {
+      "create": "Create User",
+      "edit": "Edit User"
+    },
+    "fields": {
+      "username": "Username",
+      "email": "Email",
+      "password": "Password",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "userKind": "User Type",
+      "isStaff": "Admin Login",
+      "defaultTenant": "Default Tenant",
+      "roles": "Roles"
+    },
+    "validation": {
+      "usernameRequired": "Please input username",
+      "emailRequired": "Please input email",
+      "passwordPlaceholder": "Leave blank on edit to keep current password",
+      "userKindRequired": "Please select user type",
+      "statusRequired": "Please select status",
+      "isStaffRequired": "Please select admin login permission"
+    },
+    "kind": {
+      "platform": "Platform Operator",
+      "tenant": "Tenant User",
+      "platformShort": "Platform",
+      "tenantShort": "Tenant"
+    }
+  },
+  "approval": {
+    "tenantApplication": "Tenant Applications",
+    "userRegistration": "User Registrations",
+    "actions": {
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "status": {
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "fields": {
+      "appliedAt": "Applied At",
+      "reviewedAt": "Reviewed At",
+      "rejectReason": "Reject Reason",
+      "adminUsername": "Admin Username",
+      "adminEmail": "Admin Email",
+      "storageMb": "Storage (MB)"
+    },
+    "messages": {
+      "userApproved": "User registration approved",
+      "userRejected": "User registration rejected",
+      "tenantApproved": "Tenant application approved",
+      "tenantRejected": "Tenant application rejected",
+      "reviewRejectReason": "Rejected by operations review"
+    }
+  },
+  "business": {
+    "listSuffix": " List",
+    "monthlyGoalProgress": "Monthly Goal Progress",
+    "operationTips": "Operation Tips",
+    "nextStep": "Next Step",
+    "defaultNextStep": "Complete base data first, then integrate real business APIs.",
+    "quickActions": "Quick Actions",
+    "totalCount": "Total {{count}} items"
+  },
+  "vat": {
+    "listTitle": "VAT Rates",
+    "actions": {
+      "create": "Create VAT Rate",
+      "edit": "Edit VAT Rate"
+    },
+    "fields": {
+      "countryCode": "Country Code",
+      "name": "Name",
+      "rate": "Rate (%)",
+      "priceMode": "Price Mode",
+      "effectiveFrom": "Effective From",
+      "effectiveTo": "Effective To"
+    },
+    "priceMode": {
+      "inclusive": "Tax Included",
+      "exclusive": "Tax Excluded"
+    },
+    "validation": {
+      "countryRequired": "Please input country code",
+      "nameRequired": "Please input VAT name",
+      "rateRequired": "Please input VAT rate",
+      "effectiveFromRequired": "Please select effective date",
+      "statusRequired": "Please select status"
+    }
+  },
+  "consent": {
+    "listTitle": "Consent Logs",
+    "fields": {
+      "tenant": "Tenant",
+      "user": "User",
+      "type": "Consent Type",
+      "action": "Action",
+      "policyVersion": "Policy Version",
+      "ipAddress": "IP Address",
+      "userAgent": "User Agent"
+    },
+    "types": {
+      "cookie": "Cookie",
+      "privacyPolicy": "Privacy Policy",
+      "marketing": "Marketing",
+      "terms": "Terms"
+    },
+    "actions": {
+      "accepted": "Accepted",
+      "revoked": "Revoked",
+      "updated": "Updated"
+    }
+  },
+  "translation": {
+    "productListTitle": "Product Translations",
+    "categoryListTitle": "Category Translations",
+    "actions": {
+      "createProduct": "Create Product Translation",
+      "editProduct": "Edit Product Translation",
+      "createCategory": "Create Category Translation",
+      "editCategory": "Edit Category Translation"
+    },
+    "fields": {
+      "product": "Product",
+      "category": "Category",
+      "language": "Language",
+      "name": "Translated Name",
+      "summary": "Translated Summary",
+      "description": "Translated Description",
+      "seoTitle": "SEO Title",
+      "seoDescription": "SEO Description"
+    },
+    "validation": {
+      "productRequired": "Please select product",
+      "categoryRequired": "Please select category",
+      "languageRequired": "Please select language",
+      "nameRequired": "Please input translated name"
+    }
+  },
+  "profile": {
+    "countryDefault": "China",
+    "avatarHelp": "Supports JPG, PNG, GIF, WebP. Max file size is 2MB.",
+    "menu": {
+      "basic": "Basic Settings",
+      "security": "Security Settings",
+      "binding": "Account Binding",
+      "notifications": "Notifications"
+    },
+    "fields": {
+      "bio": "Bio",
+      "gender": "Gender",
+      "countryRegion": "Country/Region",
+      "provinceCity": "Province/City",
+      "address": "Street Address",
+      "phone": "Phone",
+      "avatarUrl": "Avatar URL",
+      "avatar": "Avatar"
+    },
+    "placeholder": {
+      "email": "Please input email",
+      "lastName": "Please input last name",
+      "firstName": "Please input first name",
+      "bio": "Bio",
+      "province": "Please select province",
+      "city": "Please select city",
+      "address": "Please input address",
+      "phone": "Please input phone"
+    },
+    "gender": {
+      "unset": "Unset",
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    },
+    "actions": {
+      "updateBasic": "Update Basic Info",
+      "changeAvatar": "Change Avatar",
+      "setup": "Setup",
+      "bind": "Bind",
+      "unbind": "Unbind",
+      "edit": "Edit"
+    },
+    "messages": {
+      "profileUpdated": "Profile updated",
+      "selectImage": "Please select an image file",
+      "avatarTooLarge": "Avatar size must be <= 2MB",
+      "avatarUpdated": "Avatar updated",
+      "avatarUploadFailed": "Avatar upload failed",
+      "passwordUpdated": "Password updated, please login again",
+      "passwordUpdateFailed": "Password update failed",
+      "bindingOn": "{{provider}} account bound",
+      "bindingOff": "{{provider}} account unbound",
+      "notificationOn": "Notifications enabled",
+      "notificationOff": "Notifications disabled"
+    },
+    "validation": {
+      "emailInvalid": "Please input a valid email",
+      "currentPasswordRequired": "Please input current password",
+      "newPasswordRequired": "Please input new password",
+      "passwordMinLength": "Password must be at least 8 characters",
+      "confirmPasswordRequired": "Please confirm new password",
+      "passwordNotMatch": "Passwords do not match"
+    },
+    "security": {
+      "password": "Account Password",
+      "passwordStrength": "Current strength: Strong",
+      "securePhone": "Secure Phone",
+      "boundPhone": "Bound phone: {{value}}",
+      "unboundPhone": "No bound phone",
+      "secureQuestion": "Security Question",
+      "secureQuestionDesc": "Not set. Security questions help protect your account.",
+      "backupEmail": "Backup Email",
+      "boundEmail": "Bound email: {{value}}",
+      "unboundEmail": "No bound email",
+      "mfaDevice": "MFA Device",
+      "mfaDesc": "No MFA device bound. Bind one for secondary verification.",
+      "protected": "Protected",
+      "changePassword": "Change Password",
+      "currentPassword": "Current Password",
+      "newPassword": "New Password",
+      "confirmPassword": "Confirm New Password"
+    },
+    "binding": {
+      "taobao": "Taobao",
+      "alipay": "Alipay",
+      "dingtalk": "DingTalk",
+      "bindTaobao": "Bind Taobao",
+      "boundTaobao": "Taobao account is bound",
+      "unboundTaobao": "Taobao account is not bound",
+      "bindAlipay": "Bind Alipay",
+      "boundAlipay": "Alipay account is bound",
+      "unboundAlipay": "Alipay account is not bound",
+      "bindDingtalk": "Bind DingTalk",
+      "boundDingtalk": "DingTalk account is bound",
+      "unboundDingtalk": "DingTalk account is not bound"
+    },
+    "notifications": {
+      "userMessages": "User Messages",
+      "userMessagesDesc": "Messages from other users will be sent as in-app notifications.",
+      "systemMessages": "System Messages",
+      "systemMessagesDesc": "System messages will be sent as in-app notifications.",
+      "todoTasks": "Todo Tasks",
+      "todoTasksDesc": "Todo tasks will be sent as in-app notifications."
+    },
+    "switch": {
+      "on": "On",
+      "off": "Off"
+    }
+  },
+  "userManage": {
+    "roles": {
+      "admin": "Admin",
+      "editor": "Editor",
+      "viewer": "Viewer"
+    },
+    "search": {
+      "keyword": "Keyword",
+      "keywordPlaceholder": "Username / Nickname / Email",
+      "onlyActive": "Only Active",
+      "attachment": "Attachment (Upload Demo)"
+    },
+    "form": {
+      "usernamePlaceholder": "Unique login name",
+      "nickname": "Nickname",
+      "nicknameRequired": "Please input nickname",
+      "roleRequired": "Please select role",
+      "active": "Enable Account"
+    },
+    "errors": {
+      "usernameExists": "Username already exists",
+      "missingId": "Missing id",
+      "userNotFound": "User not found"
+    },
+    "import": {
+      "userA": "Imported User A",
+      "userB": "Imported User B"
+    }
+  },
+  "languages": {
+    "en": "English",
+    "zh": "简体中文",
+    "id": "Bahasa Indonesia",
+    "vi": "Tiếng Việt",
+    "ru": "Русский",
+    "de": "Deutsch",
+    "fr": "Français",
+    "es": "Español",
+    "it": "Italiano",
+    "pt": "Português",
+    "pl": "Polski",
+    "nl": "Nederlands",
+    "th": "ไทย"
+  }
+}
